@@ -1,0 +1,22 @@
+# Python / Backend
+ride_share_app_backend/venv/
+__pycache__/
+*.pyc
+.vscode/
+
+# Flutter / Frontend
+frontend/.dart_tool/
+frontend/.idea/
+frontend/.metadata
+frontend/build/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/*.iml
+frontend/ios/Pods/
+frontend/ios/.symlinks/
+frontend/ios/Flutter/App.framework
+frontend/ios/Flutter/Flutter.framework
+frontend/pubspec.lock
+
+# OS files
+.DS_Store
